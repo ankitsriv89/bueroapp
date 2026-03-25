@@ -1,0 +1,160 @@
+# =============================================================================
+# BueroApp — Curated News Sources (Admin-managed)
+# =============================================================================
+# Sources are scraped by admin trigger. Articles are extracted by AI and
+# become pending reports. Admin reviews and approves before data enters DB.
+#
+# Types: rss | sitemap | web
+# Categories: news | legal | government | investigation
+# =============================================================================
+
+sources:
+
+  # ─── National News ────────────────────────────────────────────────────
+  - name: "The Hindu"
+    url: "https://www.thehindu.com/news/national/feeder/default.rss"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 1
+    tags: [national, broadsheet]
+
+  - name: "Indian Express"
+    url: "https://indianexpress.com/section/india/feed/"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 1
+    tags: [national, investigations]
+
+  - name: "NDTV India"
+    url: "https://feeds.feedburner.com/ndtvnews-india-news"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 1
+    tags: [national]
+
+  - name: "Hindustan Times"
+    url: "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 2
+    tags: [national]
+
+  - name: "Times of India"
+    url: "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 2
+    tags: [national]
+
+  - name: "The Wire"
+    url: "https://thewire.in/feed"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 1
+    tags: [national, investigations, independent]
+
+  - name: "Scroll.in"
+    url: "https://scroll.in/rss/feed"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 2
+    tags: [national, independent]
+
+  - name: "Deccan Herald"
+    url: "https://www.deccanherald.com/national/rss"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 2
+    tags: [south]
+
+  - name: "Firstpost"
+    url: "https://www.firstpost.com/rss/india.xml"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 2
+    tags: [national]
+
+  - name: "The News Minute"
+    url: "https://www.thenewsminute.com/feed"
+    type: rss
+    enabled: true
+    category: news
+    language: en
+    priority: 2
+    tags: [south, karnataka, telangana, kerala]
+
+  # ─── Legal & Courts ───────────────────────────────────────────────────
+  - name: "LiveLaw"
+    url: "https://www.livelaw.in/feed"
+    type: rss
+    enabled: true
+    category: legal
+    language: en
+    priority: 1
+    tags: [courts, legal, judgments]
+
+  - name: "Bar and Bench"
+    url: "https://www.barandbench.com/feed"
+    type: rss
+    enabled: true
+    category: legal
+    language: en
+    priority: 1
+    tags: [courts, legal]
+
+  # ─── Investigation / Anti-Corruption ──────────────────────────────────
+  - name: "CBI Press Releases"
+    url: "https://cbi.gov.in/pressreleases"
+    type: web
+    enabled: true
+    category: investigation
+    language: en
+    priority: 1
+    tags: [cbi, enforcement]
+
+  - name: "Enforcement Directorate"
+    url: "https://enforcementdirectorate.gov.in/press-release"
+    type: web
+    enabled: true
+    category: investigation
+    language: en
+    priority: 1
+    tags: [ed, enforcement]
+
+  # ─── Government ───────────────────────────────────────────────────────
+  - name: "DoPT Orders"
+    url: "https://dopt.gov.in/documents/orders-circulars"
+    type: web
+    enabled: true
+    category: government
+    language: en
+    priority: 2
+    tags: [transfers, postings]
+
+  # ─── Disabled ─────────────────────────────────────────────────────────
+  - name: "Lokayukta Karnataka"
+    url: "https://lokayukta.kar.nic.in"
+    type: web
+    enabled: false
+    category: investigation
+    language: en
+    priority: 3
+    tags: [lokayukta, karnataka]
